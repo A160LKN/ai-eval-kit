@@ -2,7 +2,7 @@
 
 [![AI eval](https://github.com/A160LKN/ai-eval-kit/actions/workflows/eval.yml/badge.svg?branch=main)](https://github.com/A160LKN/ai-eval-kit/actions/workflows/eval.yml)
 
-**Русский** · [English](README.en.md)
+[EN](README.en.md)
 
 Инструмент для тестирования AI-ассистента маркетплейса: набор проверочных запросов, автоматическая оценка ответов и сравнение версий ассистента перед релизом.
 

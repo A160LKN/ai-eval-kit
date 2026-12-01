@@ -2,7 +2,7 @@
 
 [![AI eval](https://github.com/A160LKN/ai-eval-kit/actions/workflows/eval.yml/badge.svg?branch=main)](https://github.com/A160LKN/ai-eval-kit/actions/workflows/eval.yml)
 
-[Русский](README.md) · **English**
+[RU](README.md)
 
 A tool for testing a marketplace AI assistant: a set of probe requests, automatic answer scoring and a comparison of assistant versions before release.
 
