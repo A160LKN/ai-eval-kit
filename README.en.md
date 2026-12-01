@@ -1,12 +1,19 @@
 # AI Eval Kit
 
-[![AI eval](https://github.com/A160LKN/ai-eval-kit/actions/workflows/eval.yml/badge.svg?branch=main)](https://github.com/A160LKN/ai-eval-kit/actions/workflows/eval.yml)
+[![AI eval](https://github.com/A160LKN/ai-eval-kit/actions/workflows/eval.yml/badge.svg?branch=main)](https://github.com/A160LKN/ai-eval-kit/actions/workflows/eval.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-3d5f8a)](LICENSE)
 
 [RU](README.md)
 
 A tool for testing a marketplace AI assistant: a set of probe requests, automatic answer scoring and a comparison of assistant versions before release.
 
 An LLM answer can sound convincing and still be wrong. This project shows how to check such answers systematically rather than by eye: with the same criteria, on every change, with a clear decision — ship or not.
+
+## About
+
+- **Purpose:** Release checks for a marketplace AI assistant.
+- **Problem it solves:** An LLM answer can sound convincing and still be wrong; eyeballing it is neither repeatable nor scalable.
+- **Who it is for:** QA engineers and teams shipping LLM-based features.
+- **Status:** A working evaluation suite with a CI quality gate.
 
 ## What is checked — 14 cases
 
@@ -102,3 +109,9 @@ tests/            tests of the checks themselves
 - meaning-based scoring with a second model (LLM-as-judge) for answers that a substring cannot check;
 - several runs per case and a pass rate instead of pass / fail;
 - metric history across versions and a quality chart.
+
+## Authorship and license
+
+© 2026 Aibol Kazbayev. The source code is available under the MIT License ([LICENSE](LICENSE)): you may use, modify and distribute it provided the copyright notice is kept. The project name and visual identity are not licensed.
+
+Questions and suggestions — [aibolkazbayev@gmail.com](mailto:aibolkazbayev@gmail.com) · [LinkedIn](https://www.linkedin.com/in/aibolkazbayev/). Vulnerabilities — see the [security policy](https://github.com/A160LKN/.github/blob/main/SECURITY.md).
